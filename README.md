@@ -552,6 +552,7 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[xctools](https://github.com/nzrsky/xctools-mcp-server)** - 🍎 MCP server for Xcode's xctrace, xcrun, xcodebuild.
 - **[YouTube](https://github.com/anaisbetts/mcp-youtube)** - Fetch YouTube subtitles
 - **[Yuga Planner](https://github.com/blackopsrepl/yuga-planner)** - AI Task schedule planning with LLamaIndex and Timefold: breaks down a task description and schedules it around an existing calendar
+- **[Liebreich EU Compliance](https://github.com/Liebreich-Software/liebreich-mcp-compliance)** - Remote MCP server and stdio bridge (`npx -y liebreich-mcp-compliance mcp`) exposing 14 deterministic tools for German XRechnung 3.0.2 / ZUGFeRD 2.3 (EN 16931 / KoSIT), EU VAT/LEI, GDPR/WCAG/BFSG, and NIS2/DORA checks.
 
 ## Clients
 
